@@ -1,0 +1,30 @@
+[{
+ "name": "c-Myb_R2R3_PR264_G_5bp_2026-11-18_22:09",
+ "modelSeeds": [
+  "341"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "NPELIKGPWTKEEDQRVIELVQKYGPKRWSVIAKHLKGRIGKQCRERWHNHLNPEVKKTSWTEEEDRIIYQAHKRLGNRWAEIAKLLPGRTDNAIKNHWNSTMRRKV",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "CAGGGTCGTTACGAAG",
+    "count": 1
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "CTTCGTAACGACCCTG",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

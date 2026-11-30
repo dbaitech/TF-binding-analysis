@@ -1,0 +1,30 @@
+[{
+ "name": "Wildtype_baseline_R2R3_Binding_Dead_Mutant_DNA_2026-11-25_21:08",
+ "modelSeeds": [
+  "341"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "NPELIKGPWTKEEDQRVIELVQKYGPKRWSVIAKHLKGRIGKQCRERWHNHLNPEVKKTSWTEEEDRIIYQAHKRLGNRWAEIAKLLPGRTDNAIKNHWNSTMRRKV",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "TCGACACATTATAACGGTTTTTTAGC",
+    "count": 1
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "GCTAAAAAACCGTTATAATGTGTCGA",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

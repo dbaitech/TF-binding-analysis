@@ -26,5 +26,8 @@ This repository contains the data and code to generate plots for my analysis of 
 `scrambled_dna_analysis.py`
 - Creates the bar and scatter plots from the AF3 predictions on scrambled DNA
 
+`results_analysis.ipynb`
+- A Jupyter Notebook used for looking into specifics
+
 `utils.py`
 - Contains reusable bar and scatter plot functions

@@ -17,11 +17,15 @@ NAME_CONVERSION = {
     "cmyb": "c-Myb",
     "full": "Full",
     "dbd": "DBD",
+    "notdbd": "Not DBD",
     "r1": "R1",
     "r2r3": "R2R3",
     "wt": "wildtype",
     "sub": "substitution",
+    "sub1": "substitution 1",
+    "sub2": "substitution 2",
     "scr": "scrambled",
+    "syn": "synthetic",
     "cdk1": "CDK1",
     "pr264": "PR264",
     "1mse": "1MSE",
@@ -31,10 +35,10 @@ NAME_CONVERSION = {
 PATTERN = re.compile(
     r"^(?P<experiment_type>exp|positive|negative)"
     r"_(?P<protein>cmyb)"
-    r"_(?P<protein_mutation>wt|sub)"
-    r"_(?P<protein_part>full|dbd|r1|r2r3)"
+    r"_(?P<protein_mutation>wt|sub|sub1|sub2)"
+    r"_(?P<protein_part>full|dbd|notdbd|r1|r2r3)"
     r"_(?P<gene>cdk1|pr264|1mse|mim1)"
-    r"_(?P<gene_mutation>wt|sub|scr)"
+    r"_(?P<gene_mutation>wt|sub|scr|syn)"
     r"_(?P<binding_site_id>na|[a-z])$"
 )
 

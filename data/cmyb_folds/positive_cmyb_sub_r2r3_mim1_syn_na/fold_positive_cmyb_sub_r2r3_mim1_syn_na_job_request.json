@@ -1,0 +1,30 @@
+[{
+ "name": "positive_cmyb_sub_r2r3_mim1_syn_na",
+ "modelSeeds": [
+  "341"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "NPELIKGPWTKEEDQRVIELVQKYGPKRWSVIAKHLKGRIGKQCRERWHNHLNPEVKKTSWTEEEDRIIYQAHKRLGNRWAEIAKLLPGRTDNAIENHWDSTMEEEV",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "TACAGGCATAACGGTTCCGTAGTGA",
+    "count": 1
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "TCACTACGGAACCGTTATGCCTGTA",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

@@ -1,0 +1,30 @@
+[{
+ "name": "negative_cmyb_wt_notdbd_cdk1_wt_a",
+ "modelSeeds": [
+  "341"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "ESSKASQPAVATSFQKNSHLMGFAQAPPTAQLPATGQPTVNNDYSYYHISEAQNVSSHVPYPVALHVNIVNVPQPAAAAIQRHYNDEDPEKEKRIKELELL",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "AAACATAACTATAC",
+    "count": 1
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "GTATAGTTATGTTT",
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

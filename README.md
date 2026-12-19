@@ -1,6 +1,6 @@
 # TF Binding Analysis Project
 
-This repository contains the data and code to generate plots for my analysis of AlphaFold3's prediction of protein-DNA binding for the human c-Myb transcription factor. 
+This repository contains the data and code to generate plots for my analysis of AlphaFold3's prediction of protein-DNA binding for the human c-Myb transcription factor found in`TF_Binding_Analysis_Final_Report.pdf`.
 
 ## Guide:
 `data`
